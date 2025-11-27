@@ -1,10 +1,8 @@
 // this is how you write comments here in the js app
 
 document.addEventListener("DOMContentLoaded", () => {
-  document.getElementById("button1").onclick = () => {
-    alert("This button was clicke");
-    console.log("This button was also clicked");
-  };
+  /*document.getElementById("button1").onclick = () => {
+    alert("This button was clicked");
+  };*/
+  document.getElementById('to-display').innerHTML = 'This is testing';
 });
-
-console.log("Hello world in the shiny app");

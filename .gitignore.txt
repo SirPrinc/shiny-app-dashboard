@@ -1,2 +1,0 @@
-.Rhistory
-shiny-app.Rproj/
