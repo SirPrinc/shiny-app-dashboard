@@ -58,16 +58,129 @@ body {
   margin: 0;
 }
 
-.title-panel {
-  background-color: black;
+
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 5rem;
+  background-color: #2F2B59;
   color: white;
-  padding: 0;
-  border-radius: 0;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
-.first-header {
-  color: #444;
-  font-size: 22px;
-  font-weight: bold;
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 5px;
+  margin-left: 5px;
+  margin-right: 5px;
+  margin-bottom: 20px;
 }
+
+.column1 {
+  width: 100%;
+  height: calc(100vh - 5rem);
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+}
+
+.column2 {
+  background-color: white;
+  width: 100%;
+  height: calc(100vh - 5rem);
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 5px;
+}
+
+.column3 {
+  width: 100%;
+  height: calc(100vh - 5rem);
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+.barchart-container {
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.compound-bar-container {
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.map-chart {
+  color: black;
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.donut-chart {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.two-summary-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.half-pie-chart1 {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.half-pie-chart2 {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+.card1 {
+  border: 2px solid black;
+  border-radius: 10px;
+}
+
+
+.card2 {
+  border: 2px solid black;
+}
+
+.style-border-top {
+  border-radius: 10px;
+  border-top: 6px solid green;
+}
+
+.details-for-chart {
+  color: black;
+  background-color: #72AB85;
+  padding: 2px;
+  text-align: center;
+  border-style: ridge;
+  border: 1px solid black;
+  margin: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
 
