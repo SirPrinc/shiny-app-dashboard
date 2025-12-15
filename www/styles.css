@@ -70,6 +70,9 @@ body {
   color: white;
   font-size: 2rem;
   font-weight: bold;
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 .grid-container {
@@ -135,16 +138,35 @@ body {
 
 .card1 {
   border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 
 .card2 {
   border: 2px solid black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .top-border-radius {
   border-radius: 10px;
   border-top: 7px solid green;
+}
+
+.text-output {
+  font-family: "Arial Black", Gadget, sans-serif;
+  font-size: 18px;
+  letter-spacing: -1.6px;
+  word-spacing: 1px;
+  color: #713CFF;
+  font-weight: normal;
+  text-decoration: underline;
+  font-style: normal;
+  font-variant: normal;
+  text-transform: none;
 }
 
 

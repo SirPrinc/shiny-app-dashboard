@@ -3,12 +3,17 @@ library(htmltools)
 library(htmlwidgets)
 library(ggplot2)
 
+## source a file
+
+source("Data Analysis.R")
+
 ui <- fluidPage(
   # importing the style sheet file for the styling and javascript file for
   ## scripting.
   tags$head(
     tags$link(rel = "stylesheet", type = "text/css", href = "styles.css"),
-    tags$script(src = "script.js")
+    tags$script(src = "script.js"),
+    tags$link(rel = "icon", type = "svg", href = "favicon.svg")
   ),
   
   
@@ -25,7 +30,8 @@ ui <- fluidPage(
       div(class="column1",
           div(
             class="barchart-container top-border-radius",
-            "Here we keep the barchart summary for the data"
+            "Here we keep the barchart summary for the data",
+            plotOutput("chart_output")
           ),
           div(
             class="compound-bar-container top-border-radius",
@@ -51,10 +57,18 @@ ui <- fluidPage(
         div(
           class="two-summary-cards",
           div(
-            class="card1 top-border-radius"
+            class="card1 top-border-radius",
+            p(
+              class = "text-output",
+              textOutput("number_of_survey_takers")
+            )
           ),
           div(
-            class="card2 top-border-radius"
+            class="card2 top-border-radius",
+            p(
+              class = "text-output",
+              textOutput("average_age"),
+            ),
           ),
         ),
         div(
@@ -70,16 +84,16 @@ ui <- fluidPage(
 )
 
 server <- function(input, output) {
-  observeEvent(input$some_event, { # Trigger insertion based on an event
-    insertUI(
-      selector = "#dounut_chart", # Target the div by its ID
-      ui = plotOutput("my_chart_output") # The UI element to insert
-    )
+  output$chart_output <- renderPlot({
+    plot_chart()
   })
   
-  output$my_chart_output <- renderPlot({
-    # Your R charting code here (e.g., ggplot2)
-    ggplot(mtcars, aes(mpg, hp)) + geom_point()
+  output$number_of_survey_takers <- renderText({
+    number_of_all_survery_takers
+  })
+  
+  output$average_age <- renderText({
+    average_age_of_participants
   })
 }
 

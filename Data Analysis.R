@@ -69,9 +69,16 @@ average_age_of_participants <- round(mean(copy_of_dataset$age),1)
 ## average rate of how happy someone is based on their salary
 percent_of_happy_with_salary<- round(mean(copy_of_dataset$happy_with_salary, na.rm = TRUE),1)
 
-percent_of_happy_with_salary_
 
 ## average rate of how happy someone is based on their work life balance
+
+plot_chart <- function() {
+  barplot(table(mtcars$cyl),
+          main = "Number of Cars by Cylinders",
+          xlab = "Cylinders",
+          ylab = "Count")
+  
+}
 
 
   
