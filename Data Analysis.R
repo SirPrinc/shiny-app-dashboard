@@ -1,3 +1,4 @@
+## necessary libraries for perfoming our analysis for the dashboard.
 library(tidyverse)
 library(dplyr)
 library(readxl)
@@ -64,6 +65,14 @@ number_of_all_survery_takers <- nrow(copy_of_dataset)
 
 ## average age of all survey takers
 average_age_of_participants <- round(mean(copy_of_dataset$age),1)
+
+## average rate of how happy someone is based on their salary
+percent_of_happy_with_salary<- round(mean(copy_of_dataset$happy_with_salary, na.rm = TRUE),1)
+
+percent_of_happy_with_salary_
+
+## average rate of how happy someone is based on their work life balance
+
 
   
   

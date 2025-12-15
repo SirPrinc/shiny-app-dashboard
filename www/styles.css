@@ -1,5 +1,6 @@
 /* this is how you write a comment here in css file*/
 
+
     /* Example of a basic full reset */
 html, body, div, span, applet, object, iframe,
 h1, h2, h3, h4, h5, h6, p, blockquote, pre,
@@ -65,23 +66,17 @@ body {
   justify-content: center;
   width: 100%;
   height: 5rem;
-  background-color: #2F2B59;
+  background-color: #10133B;
   color: white;
   font-size: 2rem;
   font-weight: bold;
-  margin-bottom: 5px;
-  position: sticky;
-  top: 0;
-  z-index: 100;
 }
 
 .grid-container {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 5px;
-  margin-left: 5px;
-  margin-right: 5px;
-  margin-bottom: 20px;
+  margin: 5px;
 }
 
 .column1 {
@@ -93,7 +88,6 @@ body {
 }
 
 .column2 {
-  background-color: white;
   width: 100%;
   height: calc(100vh - 5rem);
   display: grid;
@@ -111,25 +105,18 @@ body {
 
 .barchart-container {
   border: 2px solid black;
-  border-radius: 10px;
-  padding: 5px;
 }
 
 .compound-bar-container {
-  background-color: white;
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 .map-chart {
-  color: black;
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 .donut-chart {
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 .two-summary-cards {
@@ -140,17 +127,14 @@ body {
 
 .half-pie-chart1 {
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 .half-pie-chart2 {
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 .card1 {
   border: 2px solid black;
-  border-radius: 10px;
 }
 
 
@@ -158,20 +142,11 @@ body {
   border: 2px solid black;
 }
 
-.style-border-top {
+.top-border-radius {
   border-radius: 10px;
-  border-top: 6px solid green;
+  border-top: 7px solid green;
 }
 
-.details-for-chart {
-  color: black;
-  background-color: #72AB85;
-  padding: 2px;
-  text-align: center;
-  border-style: ridge;
-  border: 1px solid black;
-  margin: 10px;
-}
 
 
 

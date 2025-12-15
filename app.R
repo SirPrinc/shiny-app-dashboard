@@ -2,7 +2,6 @@ library(shiny)
 library(htmltools)
 library(htmlwidgets)
 library(ggplot2)
-library(dplyr)
 
 ui <- fluidPage(
   # importing the style sheet file for the styling and javascript file for
@@ -25,12 +24,11 @@ ui <- fluidPage(
       class="grid-container",
       div(class="column1",
           div(
-            class="barchart-container style-border-top",
-            p("Average Salary by Job Title",class="details-for-chart"),
-            plotOutput("mtcars_barplot", height = 300, width = 540)
+            class="barchart-container top-border-radius",
+            "Here we keep the barchart summary for the data"
           ),
           div(
-            class="compound-bar-container style-border-top",
+            class="compound-bar-container top-border-radius",
             "here we keep the compound graph for the data"
           )
         ),
@@ -38,12 +36,12 @@ ui <- fluidPage(
       div(
         class="column2",
         div(
-          class="map-chart style-border-top",
+          class="map-chart top-border-radius",
           "here we keep the map chart"
         ),
         div(
           id="dounut_chart",
-          class="donut-chart style-border-top",
+          class="donut-chart top-border-radius",
           "here we keep the donut chart"
         )
       ),
@@ -53,17 +51,17 @@ ui <- fluidPage(
         div(
           class="two-summary-cards",
           div(
-            class="card1 style-border-top"
+            class="card1 top-border-radius"
           ),
           div(
-            class="card2 style-border-top"
+            class="card2 top-border-radius"
           ),
         ),
         div(
-          class="half-pie-chart1 style-border-top"
+          class="half-pie-chart1 top-border-radius"
         ),
         div(
-          class="half-pie-chart2 style-border-top"
+          class="half-pie-chart2 top-border-radius"
         )
       ),
     )
@@ -72,18 +70,16 @@ ui <- fluidPage(
 )
 
 server <- function(input, output) {
-  output$mtcars_barplot <- renderPlot({
-    mtcars %>%
-      transform(cyl = factor(cyl)) %>%   # make cyl categorical
-      ggplot(aes(x = cyl)) +
-      geom_bar() +
-      labs(
-        title = "Count of Cars by Number of Cylinders",
-        x = "Cylinders",
-        y = "Count"
-      ) +
-      theme_minimal()
-    
+  observeEvent(input$some_event, { # Trigger insertion based on an event
+    insertUI(
+      selector = "#dounut_chart", # Target the div by its ID
+      ui = plotOutput("my_chart_output") # The UI element to insert
+    )
+  })
+  
+  output$my_chart_output <- renderPlot({
+    # Your R charting code here (e.g., ggplot2)
+    ggplot(mtcars, aes(mpg, hp)) + geom_point()
   })
 }
 
