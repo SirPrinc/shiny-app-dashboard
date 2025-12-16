@@ -59,15 +59,23 @@ ui <- fluidPage(
           div(
             class="card1 top-border-radius",
             p(
-              class = "text-output",
-              textOutput("number_of_survey_takers")
+              class = "text-output-title",
+              "Total Number of Survey Takers"
+            ),
+            p(
+              textOutput("number_of_survey_takers") %>% 
+                tagAppendAttributes(class = "text-output")
             )
           ),
           div(
             class="card2 top-border-radius",
             p(
-              class = "text-output",
-              textOutput("average_age"),
+              class = "text-output-title",
+              "Average Age of Survey Takers"
+            ),
+            p(
+              textOutput("average_age") %>% 
+                tagAppendAttributes(class = "text-output")
             ),
           ),
         ),

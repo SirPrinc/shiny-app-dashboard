@@ -138,17 +138,11 @@ body {
 
 .card1 {
   border: 2px solid black;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 
 .card2 {
   border: 2px solid black;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .top-border-radius {
@@ -158,15 +152,30 @@ body {
 
 .text-output {
   font-family: "Arial Black", Gadget, sans-serif;
-  font-size: 18px;
+  font-size: 3rem;
   letter-spacing: -1.6px;
   word-spacing: 1px;
-  color: #713CFF;
   font-weight: normal;
-  text-decoration: underline;
   font-style: normal;
   font-variant: normal;
   text-transform: none;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.text-output-title {
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  font-size: 15px;
+  letter-spacing: 1px;
+  word-spacing: 1px;
+  color: #918B87;
+  font-weight: 400;
+  text-decoration: none;
+  font-style: normal;
+  font-variant: normal;
+  text-transform: none;
+  text-align: center;
+  margin-top: 2rem;
 }
 
 
